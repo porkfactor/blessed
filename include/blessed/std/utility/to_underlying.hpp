@@ -9,7 +9,7 @@
 
 #if !(defined(__cpp_lib_to_underlying) && __cpp_lib_to_underlying >= 202102L)
 
-#include <blessed/std/traits/transformation_trait_aliases.hpp>
+#include <blessed/std/type_traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {

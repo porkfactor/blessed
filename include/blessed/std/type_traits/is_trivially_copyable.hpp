@@ -1,11 +1,11 @@
 
-#ifndef BLESSED_STD_TRAITS_IS_TRIVIALLY_COPYABLE_HPP
-#define BLESSED_STD_TRAITS_IS_TRIVIALLY_COPYABLE_HPP
+#ifndef BLESSED_STD_TYPE_TRAITS_IS_TRIVIALLY_COPYABLE_HPP
+#define BLESSED_STD_TYPE_TRAITS_IS_TRIVIALLY_COPYABLE_HPP
 
 #if !defined(BLESSED_HAS_STD_IS_TRIVIALLY_COPYABLE)
 
 #include <blessed/blessed.hpp>
-#include <blessed/std/traits/transformation_trait_aliases.hpp>
+#include <blessed/std/type_traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {

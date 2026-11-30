@@ -3,7 +3,7 @@
 
 #include <memory>
 
-#include <blessed/memory/construct_at.hpp>
+#include <blessed/std/memory/construct_at.hpp>
 
 namespace blessed
 {

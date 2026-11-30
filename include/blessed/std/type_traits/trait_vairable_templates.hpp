@@ -1,9 +1,9 @@
-#ifndef BLESSED_STD_TRAITS_VARIABLE_TEMPLATES_HPP_
-#define BLESSED_STD_TRAITS_VARIABLE_TEMPLATES_HPP_
+#ifndef BLESSED_STD_TYPE_TRAITS_VARIABLE_TEMPLATES_HPP_
+#define BLESSED_STD_TYPE_TRAITS_VARIABLE_TEMPLATES_HPP_
 
-#include <blessed/std/traits/is_final.hpp>
-#include <blessed/std/traits/is_same.hpp>
-#include <blessed/std/traits/is_null_pointer.hpp>
+#include <blessed/std/type_traits/is_final.hpp>
+#include <blessed/std/type_traits/is_same.hpp>
+#include <blessed/std/type_traits/is_null_pointer.hpp>
 
 namespace blessed
 {

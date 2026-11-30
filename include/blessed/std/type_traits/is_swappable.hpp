@@ -1,6 +1,6 @@
 
-#ifndef BLESSED_STD_TRAITS_IS_SWAPPABLE_HPP
-#define BLESSED_STD_TRAITS_IS_SWAPPABLE_HPP
+#ifndef BLESSED_STD_TYPE_TRAITS_IS_SWAPPABLE_HPP
+#define BLESSED_STD_TYPE_TRAITS_IS_SWAPPABLE_HPP
 
 #if defined __has_include
 #if __has_include(<version>)
@@ -13,11 +13,11 @@
 #include <algorithm>
 
 #include <blessed/blessed.hpp>
-#include <blessed/std/traits/is_same.hpp>
-#include <blessed/std/traits/is_move_constructible.hpp>
-#include <blessed/std/traits/is_move_assignable.hpp>
-#include <blessed/std/traits/enable_if_t.hpp>
-#include <blessed/std/traits/void_t.hpp>
+#include <blessed/std/type_traits/is_same.hpp>
+#include <blessed/std/type_traits/is_move_constructible.hpp>
+#include <blessed/std/type_traits/is_move_assignable.hpp>
+#include <blessed/std/type_traits/enable_if_t.hpp>
+#include <blessed/std/type_traits/void_t.hpp>
 
 namespace blessed
 {

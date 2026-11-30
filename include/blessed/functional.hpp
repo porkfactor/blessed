@@ -3,7 +3,7 @@
 
 
 #include <blessed/blessed.hpp>
-#include <blessed/std/traits/enable_if_t.hpp>
+#include <blessed/std/type_traits/enable_if_t.hpp>
 
 #include <functional>
 #include <utility>

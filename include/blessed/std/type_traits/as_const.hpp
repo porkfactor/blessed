@@ -1,5 +1,5 @@
-#ifndef BLESSED_STD_TRAITS_AS_CONST_HPP
-#define BLESSED_STD_TRAITS_AS_CONST_HPP
+#ifndef BLESSED_STD_TYPE_TRAITS_AS_CONST_HPP
+#define BLESSED_STD_TYPE_TRAITS_AS_CONST_HPP
 
 #if defined __has_include
 #if __has_include(<version>)

@@ -1,5 +1,5 @@
-#ifndef BLESSED_STD_TRAITS_REMOVE_CVREF_HPP
-#define BLESSED_STD_TRAITS_REMOVE_CVREF_HPP
+#ifndef BLESSED_STD_TYPE_TRAITS_REMOVE_CVREF_HPP
+#define BLESSED_STD_TYPE_TRAITS_REMOVE_CVREF_HPP
 
 #if defined __has_include
 #if __has_include(<version>)
@@ -9,7 +9,7 @@
 
 #if !(defined(__cpp_lib_remove_cvref) && __cpp_lib_remove_cvref >= 201711L)
 
-#include <blessed/std/traits/transformation_trait_aliases.hpp>
+#include <blessed/std/type_traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {

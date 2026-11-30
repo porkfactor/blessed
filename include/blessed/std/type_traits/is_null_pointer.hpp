@@ -1,10 +1,10 @@
-#ifndef BLESSED_STD_TRAITS_IS_NULL_POINTER_HPP_
-#define BLESSED_STD_TRAITS_IS_NULL_POINTER_HPP_
+#ifndef BLESSED_STD_TYPE_TRAITS_IS_NULL_POINTER_HPP_
+#define BLESSED_STD_TYPE_TRAITS_IS_NULL_POINTER_HPP_
 
 #include <blessed/blessed.hpp>
 
 #if !BLESSED_CXX14
-#include <blessed/std/traits/is_same.hpp>
+#include <blessed/std/type_traits/is_same.hpp>
 
 namespace blessed
 {
