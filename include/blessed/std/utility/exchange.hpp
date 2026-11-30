@@ -9,8 +9,6 @@
 
 #if !(defined(__cpp_lib_exchange_function) && __cpp_lib_exchange_function >= 201304L)
 
-#include <blessed/traits/transformation_trait_aliases.hpp>
-
 namespace blessed
 {
     template <typename T, typename U = T>

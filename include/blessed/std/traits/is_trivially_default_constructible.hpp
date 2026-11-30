@@ -1,10 +1,10 @@
-#ifndef BLESSED_STD_TYPE_TRAITS_IS_TRIVIALLY_DEFAULT_CONSTRUCTIBLE_HPP
-#define BLESSED_STD_TYPE_TRAITS_IS_TRIVIALLY_DEFAULT_CONSTRUCTIBLE_HPP
+#ifndef BLESSED_STD_TRAITS_IS_TRIVIALLY_DEFAULT_CONSTRUCTIBLE_HPP
+#define BLESSED_STD_TRAITS_IS_TRIVIALLY_DEFAULT_CONSTRUCTIBLE_HPP
 
 #if !defined(BLESSED_HAS_STD_IS_TRIVIALLY_DEFAULT_CONSTRUCTIBLE)
 
 #include <blessed/blessed.hpp>
-#include <blessed/traits/transformation_trait_aliases.hpp>
+#include <blessed/std/traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {

@@ -1,5 +1,5 @@
-#ifndef BLESSED_STD_TYPE_TRAITS_LOGICAL_TRAITS_HPP
-#define BLESSED_STD_TYPE_TRAITS_LOGICAL_TRAITS_HPP
+#ifndef BLESSED_STD_TRAITS_LOGICAL_TRAITS_HPP
+#define BLESSED_STD_TRAITS_LOGICAL_TRAITS_HPP
 
 #if defined __has_include
 #if __has_include(<version>)
@@ -9,7 +9,7 @@
 
 #if !(defined(__cpp_lib_logical_traits) && __cpp_lib_logical_traits >= 201510L)
 
-#include <blessed/traits/transformation_trait_aliases.hpp>
+#include <blessed/std/traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {

@@ -1,5 +1,5 @@
-#ifndef BLESSED_STD_ITERATOR_SSIZE_HPP
-#define BLESSED_STD_ITERATOR_SSIZE_HPP
+#ifndef BLESSED_STD_TRAITS_SSIZE_HPP
+#define BLESSED_STD_TRAITS_SSIZE_HPP
 
 #if defined __has_include
 #if __has_include(<version>)

@@ -1,5 +1,5 @@
-#ifndef BLESSED_TRAITS_BOOL_CONSTANT_HPP
-#define BLESSED_TRAITS_BOOL_CONSTANT_HPP
+#ifndef BLESSED_STD_TRAITS_BOOL_CONSTANT_HPP
+#define BLESSED_STD_TRAITS_BOOL_CONSTANT_HPP
 
 #if !(defined(__cpp_lib_bool_constant) && __cpp_lib_bool_constant >= 201505L)
 

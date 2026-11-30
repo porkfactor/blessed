@@ -1,5 +1,5 @@
-#ifndef BLESSED_STD_DETAIL_IS_INVOCABLE_HPP
-#define BLESSED_STD_DETAIL_IS_INVOCABLE_HPP
+#ifndef BLESSED_STD_TRAITS_IS_INVOCABLE_HPP
+#define BLESSED_STD_TRAITS_IS_INVOCABLE_HPP
 
 #if defined __has_include
 #if __has_include(<version>)

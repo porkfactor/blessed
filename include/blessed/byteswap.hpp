@@ -3,7 +3,8 @@
 
 #include <type_traits>
 
-#include "bit.hpp"
+#include <blessed/blessed.hpp>
+#include <blessed/bit.hpp>
 
 #include <libkern/OSByteOrder.h>
 #define be16toh(x) OSSwapBigToHostInt16(x)

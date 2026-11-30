@@ -4,7 +4,7 @@
 #include <blessed/blessed.hpp>
 #include <blessed/bit.hpp>
 #include <blessed/type_traits.hpp>
-// #include <blessed/utility.hpp>
+#include <blessed/utility.hpp>
 
 #include <array>
 #include <chrono>
@@ -66,8 +66,8 @@ namespace blessed
 
             uint32_t h1 = 0;
 
-            const uint32_t c1 = 0xcc9e2d51;
-            const uint32_t c2 = 0x1b873593;
+            const uint32_t c1 = UINT32_C(0xcc9e2d51);
+            const uint32_t c2 = UINT32_C(0x1b873593);
 
             const auto *blocks = reinterpret_cast<const uint32_t *>(data + nblocks * 4);
 
@@ -125,10 +125,10 @@ namespace blessed
             using uint128 = std::pair<uint64_t, uint64_t>;
 
             // Some primes between 2^63 and 2^64.
-            static constexpr uint64_t k0 = 0xc3a5c85c97cb3127ULL;
-            static constexpr uint64_t k1 = 0xb492b66fbe98f273ULL;
-            static constexpr uint64_t k2 = 0x9ae16a3b2f90404fULL;
-            static constexpr uint64_t k3 = 0xc949d7c7509e6557ULL;
+            static constexpr uint64_t k0 = UINT64_C(0xc3a5c85c97cb3127);
+            static constexpr uint64_t k1 = UINT64_C(0xb492b66fbe98f273);
+            static constexpr uint64_t k2 = UINT64_C(0x9ae16a3b2f90404f);
+            static constexpr uint64_t k3 = UINT64_C(0xc949d7c7509e6557);
 
             template <typename Size>
             static Size loadword(const void *p)

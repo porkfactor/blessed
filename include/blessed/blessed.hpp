@@ -76,13 +76,13 @@
 #define BLESSED_NODISCARD BLESSED_ATTRIBUTE(warn_unused_result)
 #endif
 
-#if BLESSED_HAS_CPP_ATTRIBUTE(maybe_unused)
+#if BLESSED_CXX17 && BLESSED_HAS_CPP_ATTRIBUTE(maybe_unused)
 #define BLESSED_UNUSED [[maybe_unused]]
 #else
 #define BLESSED_UNUSED BLESSED_ATTRIBUTE(unused)
 #endif
 
-#if BLESSED_HAS_CPP_ATTRIBUTE(no_unique_address)
+#if BLESSED_CXX20 && BLESSED_HAS_CPP_ATTRIBUTE(no_unique_address)
 #define BLESSED_NO_UNIQUE_ADDRESS [[no_unique_address]]
 #else
 #define BLESSED_NO_UNIQUE_ADDRESS

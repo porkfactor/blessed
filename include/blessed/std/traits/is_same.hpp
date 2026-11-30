@@ -1,7 +1,7 @@
-#ifndef BLESSED_TRAITS_IS_SAME_HPP_
-#define BLESSED_TRAITS_IS_SAME_HPP_
+#ifndef BLESSED_STD_TRAITS_IS_SAME_HPP_
+#define BLESSED_STD_TRAITS_IS_SAME_HPP_
 
-#include <blessed/traits/bool_constant.hpp>
+#include <blessed/std/traits/bool_constant.hpp>
 
 namespace blessed
 {

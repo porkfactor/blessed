@@ -3,6 +3,8 @@
 
 #include <memory>
 
+#include <blessed/memory/construct_at.hpp>
+
 namespace blessed
 {
     namespace detail
@@ -30,6 +32,13 @@ namespace blessed
     {
         return shared_c_ptr<_Type>(static_cast<_Type *>(::calloc(n, sizeof(_Type))), detail::c_deleter{});
     }
+
+#if !(defined(_cpp_lib_type_trait_variable_templates) && _cpp_lib_type_trait_variable_templates >= 201510L)
+    template <typename T, typename Alloc>
+    inline BLESSED_CONSTEXPR_VALUE bool uses_allocator_v = std::uses_allocator<T, Alloc>::value;
+#else
+    using ::std::uses_allocator_v;
+#endif
 }
 
 #endif

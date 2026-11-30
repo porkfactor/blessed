@@ -1,5 +1,5 @@
-#ifndef BLESSED_TRAITS_AS_CONST_HPP
-#define BLESSED_TRAITS_AS_CONST_HPP
+#ifndef BLESSED_STD_TRAITS_AS_CONST_HPP
+#define BLESSED_STD_TRAITS_AS_CONST_HPP
 
 #if defined __has_include
 #if __has_include(<version>)
@@ -10,7 +10,6 @@
 #if !(defined(__cpp_lib_as_const) && __cpp_lib_as_const >= 201510L)
 
 #include <blessed/blessed.hpp>
-#include <blessed/traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {

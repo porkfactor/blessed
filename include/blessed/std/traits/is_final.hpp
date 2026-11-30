@@ -1,5 +1,5 @@
-#ifndef BLESSED_TRAITS_IS_FINAL_HPP
-#define BLESSED_TRAITS_IS_FINAL_HPP
+#ifndef BLESSED_STD_TRAITS_IS_FINAL_HPP
+#define BLESSED_STD_TRAITS_IS_FINAL_HPP
 
 #if !(defined(__cpp_lib_is_final) && __cpp_lib_is_final >= 201402L)
 

@@ -1,9 +1,9 @@
-#ifndef BLESSED_TRAITS_VOID_T_HPP
-#define BLESSED_TRAITS_VOID_T_HPP
+#ifndef BLESSED_STD_TRAITS_VOID_T_HPP
+#define BLESSED_STD_TRAITS_VOID_T_HPP
 
 #if !(defined(__cpp_lib_void_t) && __cpp_lib_void_t >= 201411L)
 
-#include <blessed/traits/transformation_trait_aliases.hpp>
+#include <blessed/std/traits/transformation_trait_aliases.hpp>
 
 namespace blessed
 {
