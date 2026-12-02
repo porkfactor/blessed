@@ -699,13 +699,17 @@ namespace blessed
                 using other = vector<U, N, Fixed, alloc_other>;
             };
 
-            vector() noexcept(noexcept(allocator_type())) : storage_() {}
+            vector() noexcept(noexcept(allocator_type())) :
+                storage_() {}
 
-            explicit vector(const allocator_type &alloc) noexcept : storage_(alloc) {}
+            explicit vector(const allocator_type &alloc) noexcept :
+                storage_(alloc) {}
 
-            explicit vector(size_type n, const allocator_type &alloc = allocator_type()) : storage_(n, alloc) {}
+            explicit vector(size_type n, const allocator_type &alloc = allocator_type()) :
+                storage_(n, alloc) {}
 
-            vector(size_type n, const_reference v, const allocator_type &alloc = allocator_type()) : storage_(n, v, alloc) {}
+            vector(size_type n, const_reference v, const allocator_type &alloc = allocator_type()) :
+                storage_(n, v, alloc) {}
 
             vector(std::initializer_list<value_type> list, const allocator_type &alloc = allocator_type())
                 : vector(list.begin(), list.end(), alloc)

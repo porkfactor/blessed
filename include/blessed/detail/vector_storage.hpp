@@ -1265,19 +1265,21 @@ namespace blessed
         };
 
         template <typename T, std::size_t N, bool Fixed, typename Allocator>
-        storage<T, N, Fixed, Allocator>::storage(const allocator_type &alloc) : members_(alloc, 0), data_()
+        storage<T, N, Fixed, Allocator>::storage(const allocator_type &alloc) :
+            members_(alloc, 0), data_()
         {
         }
 
         template <typename T, std::size_t N, bool Fixed, typename Allocator>
-        storage<T, N, Fixed, Allocator>::storage(size_type n, const allocator_type &alloc) : members_(alloc, 0), data_()
+        storage<T, N, Fixed, Allocator>::storage(size_type n, const allocator_type &alloc) :
+            members_(alloc, 0), data_()
         {
             this->initialize(default_value_adapter(), n, n);
         }
 
         template <typename T, std::size_t N, bool Fixed, typename Allocator>
-        storage<T, N, Fixed, Allocator>::storage(size_type n, const_reference v, const allocator_type &alloc)
-            : members_(alloc, 0), data_()
+        storage<T, N, Fixed, Allocator>::storage(size_type n, const_reference v, const allocator_type &alloc) :
+            members_(alloc, 0), data_()
         {
             this->initialize(copy_value_adapter(v), n, n);
         }
